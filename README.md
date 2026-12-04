@@ -3,7 +3,7 @@
 Downloads Colorado's public business entity registry and cleans it into one row per company.
 
 ## Source
-- URL: (the data.colorado.gov dataset link)
+- URL: https://data.colorado.gov/resource/4ykn-tg5h.json
 - Cost: free, public
 - Size: 3,147,347 companies (downloaded 2026-12-03)
 
