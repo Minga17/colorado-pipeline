@@ -3,7 +3,7 @@
 Downloads Colorado's public business entity registry and cleans it into one row per company.
 
 ## Why I built this
-[In your own words: why you built it, and what surprised you most, e.g. that the website export quietly stopped at about 60,000 rows when the real registry has 3.1 million.]
+As an aspiring IT student working toward a career in data engineering, I wanted to build a real ingestion pipeline instead of just reading about them. Two things caught my eye. First, the full registry has over 3.1 million companies, but the website's export quietly stopped at about 60,000 rows. Second, about 60% of company names had a status and a date glued to the end. The biggest lesson I learned was to never trust a download until you count the rows: my first file was missing 98% of the data.
 
 ## Source
 - Dataset: Business Entities in Colorado (Colorado Information Marketplace)
